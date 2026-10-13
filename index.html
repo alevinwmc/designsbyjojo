@@ -80,7 +80,7 @@
   .hero-rail{position:relative;width:100%;overflow:hidden;
     -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%);
     mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%)}
-  .rail-track{display:flex;gap:14px;width:max-content;animation:railMove 145s linear infinite;will-change:transform}
+  .rail-track{display:flex;gap:14px;width:max-content;animation:railMove 164s linear infinite;will-change:transform}
   .hero-rail:hover .rail-track{animation-play-state:paused}
   .rail-item{height:clamp(150px,25vh,236px);flex:0 0 auto;position:relative;background:var(--panel);cursor:pointer;border:0;padding:0;display:block;overflow:hidden}
   .rail-item img{height:100%;width:auto;display:block;object-fit:cover;filter:saturate(1.05);transition:transform .6s var(--ease)}
@@ -529,7 +529,10 @@ const WORKS = [
 {"id": "DBJ-065", "title": "Garnet Rose Crown Bowl", "collection": "bloom", "collection_label": "Flowers", "palette": "green", "orient": "square", "ar": 1.0, "desc": "A speckled celadon bowl crowned with a thick ring of garnet roses.", "thumb": "images/thumb/work-65.jpg", "full": "images/full/work-65.jpg"},
 {"id": "DBJ-066", "title": "Rose Tulipiere", "collection": "bloom", "collection_label": "Flowers", "palette": "blue", "orient": "square", "ar": 1.0, "desc": "A teal vase sprouting eight red rose-tipped spouts.", "thumb": "images/thumb/work-66.jpg", "full": "images/full/work-66.jpg"},
 {"id": "DBJ-067", "title": "Winged Rose Raku Pot", "collection": "glaze", "collection_label": "Glaze Studies", "palette": "blue", "orient": "square", "ar": 1.0, "desc": "A metallic raku pot set with a sculpted winged-rose medallion.", "thumb": "images/thumb/work-67.jpg", "full": "images/full/work-67.jpg"},
-{"id": "DBJ-068", "title": "Blush Starburst Bowl", "collection": "glaze", "collection_label": "Glaze Studies", "palette": "purple", "orient": "landscape", "ar": 1.0884, "desc": "A blush-pink bowl with a pale yellow starburst radiating from the well.", "thumb": "images/thumb/work-68.jpg", "full": "images/full/work-68.jpg"}
+{"id": "DBJ-068", "title": "Blush Starburst Bowl", "collection": "glaze", "collection_label": "Glaze Studies", "palette": "purple", "orient": "landscape", "ar": 1.0884, "desc": "A blush-pink bowl with a pale yellow starburst radiating from the well.", "thumb": "images/thumb/work-68.jpg", "full": "images/full/work-68.jpg"},
+{"id": "DBJ-069", "title": "Sunset Rose Garland Bowl", "collection": "bloom", "collection_label": "Flowers", "palette": "gold", "orient": "square", "ar": 1.0, "desc": "A sage-gray footed bowl wrapped in a dense garland of pink roses edged in amber.", "thumb": "images/thumb/work-69.jpg", "full": "images/full/work-69.jpg"},
+{"id": "DBJ-070", "title": "Ember Drip Pedestal Bowl", "collection": "glaze", "collection_label": "Glaze Studies", "palette": "purple", "orient": "square", "ar": 1.0, "desc": "A footed bowl where a cobalt rim melts into ember-orange and violet drips over a cream base.", "thumb": "images/thumb/work-70.jpg", "full": "images/full/work-70.jpg"},
+{"id": "DBJ-071", "title": "Amber Rose Garland Bowl", "collection": "bloom", "collection_label": "Flowers", "palette": "gold", "orient": "square", "ar": 1.0, "desc": "A deep brown bowl ringed with raspberry roses tipped in honey-amber glaze.", "thumb": "images/thumb/work-71.jpg", "full": "images/full/work-71.jpg"}
 ];
 
 const COLL_NOTES = {
@@ -563,7 +566,7 @@ $$('.reveal').forEach(observeReveal);
 (function buildRail(){
   const track = document.getElementById('railTrack');
   if(!track) return;
-  const ids = ['DBJ-004','DBJ-020','DBJ-031','DBJ-008','DBJ-011','DBJ-021','DBJ-022','DBJ-029','DBJ-054','DBJ-055','DBJ-056','DBJ-057','DBJ-058','DBJ-059','DBJ-060','DBJ-061','DBJ-062','DBJ-063','DBJ-064','DBJ-065','DBJ-066','DBJ-067','DBJ-068'];
+  const ids = ['DBJ-004','DBJ-020','DBJ-031','DBJ-008','DBJ-011','DBJ-021','DBJ-022','DBJ-029','DBJ-054','DBJ-055','DBJ-056','DBJ-057','DBJ-058','DBJ-059','DBJ-060','DBJ-061','DBJ-062','DBJ-063','DBJ-064','DBJ-065','DBJ-066','DBJ-067','DBJ-068','DBJ-069','DBJ-070','DBJ-071'];
   const pick = ids.map(id => WORKS.find(w => w.id===id)).filter(Boolean);
   const make = w => {
     const b = document.createElement('button');
